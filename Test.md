@@ -1,0 +1,1 @@
+I want [[home|this link]] to link to the wiki home.
